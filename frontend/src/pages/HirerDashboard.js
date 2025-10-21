@@ -92,7 +92,7 @@ const HirerDashboard = ({ user, onLogout }) => {
   const handleSearchWorkers = async () => {
     try {
       const params = new URLSearchParams();
-      if (searchFilters.category) params.append('category', searchFilters.category);
+      if (searchFilters.category && searchFilters.category !== 'all') params.append('category', searchFilters.category);
       if (searchFilters.location) params.append('location', searchFilters.location);
       if (searchFilters.min_rate) params.append('min_rate', searchFilters.min_rate);
       if (searchFilters.max_rate) params.append('max_rate', searchFilters.max_rate);
