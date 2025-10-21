@@ -22,7 +22,7 @@ const HirerDashboard = ({ user, onLogout }) => {
   const [editingProfile, setEditingProfile] = useState(false);
   const [conversations, setConversations] = useState([]);
   const [searchFilters, setSearchFilters] = useState({
-    category: "",
+    category: "all",
     location: "",
     min_rate: "",
     max_rate: ""
